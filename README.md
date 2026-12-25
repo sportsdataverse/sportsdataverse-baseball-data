@@ -108,7 +108,7 @@ updates the season lines.
 
 | workflow | schedule | last run |
 |---|---|---|
-| [![blank.yml](https://github.com/sportsdataverse/sportsdataverse-baseball-data/actions/workflows/blank.yml/badge.svg)](https://github.com/sportsdataverse/sportsdataverse-baseball-data/actions/workflows/blank.yml) | daily 01:00 UTC | never run |
+| [![blank.yml](https://github.com/sportsdataverse/sportsdataverse-baseball-data/actions/workflows/blank.yml/badge.svg)](https://github.com/sportsdataverse/sportsdataverse-baseball-data/actions/workflows/blank.yml) | daily 01:00 UTC | no recent run |
 | [![pybaseball-pbp.yml](https://github.com/sportsdataverse/sportsdataverse-baseball-data/actions/workflows/pybaseball-pbp.yml/badge.svg)](https://github.com/sportsdataverse/sportsdataverse-baseball-data/actions/workflows/pybaseball-pbp.yml) | daily 07:00 UTC in Mar-Nov | 2026-12-11 |
 
 <!-- END GENERATED: status -->
