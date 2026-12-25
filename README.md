@@ -126,15 +126,19 @@ Related repositories: [baseballr-data](https://github.com/sportsdataverse/baseba
 | Script | What it does |
 |---|---|
 | `py_baseball_pbp.py` | Downloads this year's pitches into `gamelogs/` |
-| `py_baseball_batting.py` | Downloads FanGraphs season batting lines |
-| `py_baseball_pitching.py` | Downloads FanGraphs season pitching lines, 1880-2022 |
+| `py_baseball_batting.py` | Holds `get_season_batting(first, last)`, which downloads FanGraphs season batting lines. Running the file does a different test and writes `test.csv`, so call the function: `python -c "import py_baseball_batting as b; b.get_season_batting(2022)"` |
+| `py_baseball_pitching.py` | Downloads FanGraphs season pitching lines, 1880-2022. Its path is written for Windows: on other systems the files land in the top folder |
 | `generate_batting_stats.py` | Computes batting stats from `gamelogs/`; its paths are written for Windows |
 | `PySimpleGUI.py` | A saved copy of an outside library, not part of the pipeline |
 
 ## **Maintainer setup**
 
-The scripts need Python 3 and the packages above. They need no keys. To fill the missing 2025 files, change the dates
-in `py_baseball_pbp.py`, run it from the repository root, and commit the new files in `gamelogs/`.
+The scripts need Python 3 and the packages above, and the batting script also needs `sportsdataverse` and `tqdm`. They
+need no keys.
+
+To fill the missing 2025 files, change the year loop in `py_baseball_pbp.py` to `for i in [2025]:`, run it from the
+repository root, and commit the new `gamelogs/2025_*` files. Don't change only the dates: the file names come from the
+loop's year, so this year's files would be overwritten.
 
 ## **The SportsDataverse**
 
